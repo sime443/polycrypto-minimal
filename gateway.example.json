@@ -1,0 +1,15 @@
+{
+  "listen": "127.0.0.1:8443",
+  "server_name": "ingress.lab.test",
+  "cert_file": "tls/ingress-cert.pem",
+  "ingress_ca_file": "tls/ingress-ca.pem",
+  "key_file": "tls/ingress-key.pem",
+  "origin_name": "origin.lab.test",
+  "origin_ca_file": "tls/origin-ca.pem",
+  "origins": ["127.0.0.1:9443", "127.0.0.1:9444"],
+  "requests_per_second": 100,
+  "burst": 50,
+  "max_connections": 128,
+  "max_in_flight": 20,
+  "max_body_bytes": 1048576
+}
